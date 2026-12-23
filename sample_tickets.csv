@@ -1,0 +1,241 @@
+id,opened,description,status,category,resolution,wording
+T0001,2026-09-01 22:09,Good morning. My laptop asks for a driver when I try to print. This has happened before.,Resolved,Printing,Installed the printer from the print server and set it as the default.,11-3
+T0002,2026-09-02 10:14,Suspicious message from someone pretending to be the principal. This has happened before.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-1
+T0003,2026-09-02 14:31,Please add me to the science staff mailing list. Thanks.,Resolved,Email,Granted access to the shared mailbox and calendar.,23-2
+T0004,2026-09-02 19:09,"Hi, The wireless is very slow at this end of the building.",Resolved,Network,Restarted the access point and moved it to a clearer channel.,4-1
+T0005,2026-09-03 11:09,Hello. The browser keeps opening a strange home page. Thanks.,Resolved,Software,Reset the browser settings and cleared saved site data.,19-2
+T0006,2026-09-03 17:11,My computer restarts by itself again and again and never reaches the desktop.,Resolved,Hardware,Replaced the faulty drive and rebuilt the laptop from the standard image.,14-3
+T0007,2026-09-04 00:27,The desk phone has no line since we rearranged room 12. Thanks.,Resolved,Network,Patched the wall socket to a live switch port and replaced the cable.,7-3
+T0008,2026-09-04 12:00,Hello. Outlook says disconnected at the bottom. I have a class waiting.,Resolved,Email,Rebuilt the mail profile and let the mailbox sync again.,20-1
+T0009,2026-09-04 19:17,"Hi, Everything on the laptop lags, even typing.",Resolved,Software,Removed unneeded startup programs and finished the pending updates.,18-3
+T0010,2026-09-04 21:18,Good morning. The printer in the computer lab does not show up on my new laptop.,Resolved,Printing,Installed the printer from the print server and set it as the default.,11-0
+T0011,2026-09-05 15:48,Please add the front office printer to my computer. No rush.,Resolved,Printing,Installed the printer from the print server and set it as the default.,11-1
+T0012,2026-09-06 07:30,Hello. Some keys on my keyboard have stopped working. I have a class waiting.,Resolved,Hardware,Swapped the keyboard and mouse for a new set.,15-0
+T0013,2026-09-06 19:14,"Hi, I can reach the internet at home but the VPN gives an error.",Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-1
+T0014,2026-09-07 01:39,Locked out after the weekend. It says too many attempts but I only tried once.,Resolved,Access,Unlocked the account and cleared the old password saved on the phone.,0-1
+T0015,2026-09-07 06:19,Hello. Suspicious message from someone pretending to be the principal.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-1
+T0016,2026-09-07 09:24,Good morning. My laptop asks for a driver when I try to print. No rush.,Resolved,Printing,Installed the printer from the print server and set it as the default.,11-3
+T0017,2026-09-07 21:02,"Hi, I got a strange email asking me to confirm my password and I clicked the link.",Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-0
+T0018,2026-09-08 13:13,Hello. The copier in room 104 jams on almost every page.,Resolved,Printing,Removed the torn paper and cleaned the feed rollers.,9-0
+T0019,2026-09-08 23:36,"Hi, It asks for an administrator password when I try to install PowerPoint.",Resolved,Software,Approved the request and installed the software from the company portal.,17-2
+T0020,2026-09-09 03:32,"Hi, Coffee went on the keyboard in room 210, now it types by itself.",Resolved,Hardware,Swapped the keyboard and mouse for a new set.,15-2
+T0021,2026-09-09 05:53,Hello. The copier in the library jams on almost every page. Thanks.,Resolved,Printing,Removed the torn paper and cleaned the feed rollers.,9-0
+T0022,2026-09-10 00:34,Good morning. The authenticator app is not asking me to approve my login.,Resolved,Access,Registered the new phone for sign in codes and removed the old one.,3-1
+T0023,2026-09-10 04:50,Hello. Nothing prints from room 12 although the printer looks fine. I have a class waiting.,Resolved,Printing,Cleared the stuck job and restarted the print spooler.,8-2
+T0024,2026-09-10 08:15,"Hi, Please add the front office printer to my computer. No rush.",Resolved,Printing,Installed the printer from the print server and set it as the default.,11-1
+T0025,2026-09-10 17:20,The network socket by my desk in the main office is dead. No rush.,Resolved,Network,Patched the wall socket to a live switch port and replaced the cable.,7-0
+T0026,2026-09-11 08:08,"Hello. It prints to the wrong printer each time, I want the one near me.",Resolved,Printing,Installed the printer from the print server and set it as the default.,11-2
+T0027,2026-09-11 19:54,Working from home today and the VPN says the server is not responding.,Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-3
+T0028,2026-09-12 14:34,Good morning. The math app freezes for a minute each time I save.,Resolved,Software,Cleared the application cache and installed the latest update.,16-1
+T0029,2026-09-13 09:22,I can see the team folder but it will not let me save files in it. No rush.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-3
+T0030,2026-09-14 06:13,People say they are getting spam from my address.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-3
+T0031,2026-09-14 08:15,"Hi, The touchpad does not click any more.",Resolved,Hardware,Swapped the keyboard and mouse for a new set.,15-3
+T0032,2026-09-14 23:08,I got a strange email asking me to confirm my password and I clicked the link. No rush.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-0
+T0033,2026-09-15 01:48,I can see the team folder but it will not let me save files in it. This has happened before.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-3
+T0034,2026-09-15 11:48,Good morning. My laptop only works while it is on the charger. I have a class waiting.,Resolved,Hardware,Replaced the battery under warranty.,12-2
+T0035,2026-09-15 16:30,Hello. The printer in the main office does not show up on my new laptop. Thanks.,Resolved,Printing,Installed the printer from the print server and set it as the default.,11-0
+T0036,2026-09-15 21:24,"VPN will not connect from home, it stops at verifying.",Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-0
+T0037,2026-09-16 13:55,Hello. Laptop dies as soon as I unplug it. No rush.,Resolved,Hardware,Replaced the battery under warranty.,12-0
+T0038,2026-09-17 01:44,New staff member needs permission to the PowerPoint folder.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-2
+T0039,2026-09-17 08:05,"Hi, My computer has become really slow this week. I have a class waiting.",Resolved,Software,Removed unneeded startup programs and finished the pending updates.,18-0
+T0040,2026-09-18 04:13,Request for Zoom on all the computers in room 12. This has happened before.,Resolved,Software,Approved the request and installed the software from the company portal.,17-1
+T0041,2026-09-18 14:56,Password expired this morning and the change screen will not accept a new one. No rush.,Resolved,Access,Verified identity and reset the password.,1-2
+T0042,2026-09-19 08:14,"Hi, Lost my phone, so I can't get the verification code to log on. This has happened before.",Resolved,Access,Registered the new phone for sign in codes and removed the old one.,3-2
+T0043,2026-09-20 00:43,Moved to a new desk and the wired connection does not work. Thanks.,Resolved,Network,Patched the wall socket to a live switch port and replaced the cable.,7-1
+T0044,2026-09-20 05:42,"Hi, Could I get a license for Excel when you have time? This has happened before.",Resolved,Software,Approved the request and installed the software from the company portal.,17-3
+T0045,2026-09-20 10:34,"Hi, Wi-Fi keeps dropping in the main office every few minutes. This has happened before.",Resolved,Network,Restarted the access point and moved it to a clearer channel.,4-0
+T0046,2026-09-20 19:32,Good morning. The bottom of my laptop is bulging near the battery.,Resolved,Hardware,Replaced the battery under warranty.,12-3
+T0047,2026-09-21 02:19,"Hi, Locked out after the weekend. It says too many attempts but I only tried once.",Resolved,Access,Unlocked the account and cleared the old password saved on the phone.,0-1
+T0048,2026-09-21 20:36,"Hi, The second monitor is not detected since this morning.",Resolved,Hardware,Replaced the projector cable and set the display to duplicate.,13-3
+T0049,2026-09-22 14:33,The battery goes from full to empty in half an hour.,Resolved,Hardware,Replaced the battery under warranty.,12-1
+T0050,2026-09-22 17:04,Hello. Every computer in the computer lab says no network connection. Thanks.,Resolved,Network,Replaced the switch and confirmed that all ports were back online.,5-2
+T0051,2026-09-22 23:30,"Hi, Access denied when I open the budget folder, it worked last month.",Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-1
+T0052,2026-09-23 11:30,Hello. Please reset the login for a substitute teacher in room 210.,Resolved,Access,Verified identity and reset the password.,1-1
+T0053,2026-09-23 20:15,"Hi, Can someone unlock me please, I am in room 12 and cannot log on. Thanks.",Resolved,Access,Unlocked the account and cleared the old password saved on the phone.,0-3
+T0054,2026-09-24 09:19,Good morning. It takes fifteen minutes to start up in the morning.,Resolved,Software,Removed unneeded startup programs and finished the pending updates.,18-1
+T0055,2026-09-24 23:18,"It prints to the wrong printer each time, I want the one near me. Thanks.",Resolved,Printing,Installed the printer from the print server and set it as the default.,11-2
+T0056,2026-09-25 04:21,Please add the front office printer to my computer.,Resolved,Printing,Installed the printer from the print server and set it as the default.,11-1
+T0057,2026-09-25 14:48,Working from home today and the VPN says the server is not responding. Thanks.,Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-3
+T0058,2026-09-26 06:44,Hello. Locked out after the weekend. It says too many attempts but I only tried once. I have a class waiting.,Resolved,Access,Unlocked the account and cleared the old password saved on the phone.,0-1
+T0059,2026-09-27 01:57,Working from home today and the VPN says the server is not responding. No rush.,Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-3
+T0060,2026-09-27 17:25,"Hi, The attendance website will not load in my browser. This has happened before.",Resolved,Software,Reset the browser settings and cleared saved site data.,19-0
+T0061,2026-09-27 21:23,There is a black streak on everything we print. This has happened before.,Resolved,Printing,Replaced the toner cartridge and ran a cleaning cycle.,10-2
+T0062,2026-09-28 12:44,"Hi, I forgot my password over the break and need it reset. No rush.",Resolved,Access,Verified identity and reset the password.,1-0
+T0063,2026-09-28 23:09,"Hi, Some keys on my keyboard have stopped working. This has happened before.",Resolved,Hardware,Swapped the keyboard and mouse for a new set.,15-0
+T0064,2026-09-29 18:51,I can't send because I am over my storage limit. No rush.,Resolved,Email,Archived old mail and raised the mailbox limit.,22-1
+T0065,2026-09-30 01:55,Hello. I got a strange email asking me to confirm my password and I clicked the link. I have a class waiting.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-0
+T0066,2026-09-30 11:23,Hello. Please reset the login for a substitute teacher in room 210.,Resolved,Access,Verified identity and reset the password.,1-1
+T0067,2026-10-01 06:35,My screen will not show on the smart board. Thanks.,Resolved,Hardware,Replaced the projector cable and set the display to duplicate.,13-1
+T0068,2026-10-02 01:40,"Hi, The wireless is very slow at this end of the building. Thanks.",Resolved,Network,Restarted the access point and moved it to a clearer channel.,4-1
+T0069,2026-10-02 21:52,Hello. Outlook says disconnected at the bottom. This has happened before.,Resolved,Email,Rebuilt the mail profile and let the mailbox sync again.,20-1
+T0070,2026-10-03 13:39,Hello. I forgot my password over the break and need it reset. Thanks.,Resolved,Access,Verified identity and reset the password.,1-0
+T0071,2026-10-04 02:27,"Hi, I can see the team folder but it will not let me save files in it. I have a class waiting.",Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-3
+T0072,2026-10-04 15:35,Good morning. The bottom of my laptop is bulging near the battery. No rush.,Resolved,Hardware,Replaced the battery under warranty.,12-3
+T0073,2026-10-04 23:40,Hello. The shared inbox has disappeared from Outlook. This has happened before.,Resolved,Email,Granted access to the shared mailbox and calendar.,23-3
+T0074,2026-10-05 16:07,My inbox stopped updating on the computer but it is fine on my phone.,Resolved,Email,Rebuilt the mail profile and let the mailbox sync again.,20-2
+T0075,2026-10-06 07:52,Hello. The printer pulls three sheets at once and then stops.,Resolved,Printing,Removed the torn paper and cleaned the feed rollers.,9-2
+T0076,2026-10-06 12:17,"Hello. Please install Zoom on my laptop, I need it for next term.",Resolved,Software,Approved the request and installed the software from the company portal.,17-0
+T0077,2026-10-06 17:31,Good morning. I have not received any email since yesterday. No rush.,Resolved,Email,Rebuilt the mail profile and let the mailbox sync again.,20-0
+T0078,2026-10-06 23:23,Hello. My laptop asks for a driver when I try to print.,Resolved,Printing,Installed the printer from the print server and set it as the default.,11-3
+T0079,2026-10-07 19:12,I got a strange email asking me to confirm my password and I clicked the link.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-0
+T0080,2026-10-08 16:10,"Hi, I can reach the internet at home but the VPN gives an error.",Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-1
+T0081,2026-10-09 02:43,I need access to the front office shared mailbox.,Resolved,Email,Granted access to the shared mailbox and calendar.,23-0
+T0082,2026-10-09 07:02,The printer in the main office does not show up on my new laptop. This has happened before.,Resolved,Printing,Installed the printer from the print server and set it as the default.,11-0
+T0083,2026-10-09 17:16,New staff member needs permission to the Excel folder. I have a class waiting.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-2
+T0084,2026-10-10 04:45,The browser keeps opening a strange home page. This has happened before.,Resolved,Software,Reset the browser settings and cleared saved site data.,19-2
+T0085,2026-10-10 23:00,The printer in the main office needs toner. This has happened before.,Resolved,Printing,Replaced the toner cartridge and ran a cleaning cycle.,10-1
+T0086,2026-10-11 10:03,Hello. My laptop asks for a driver when I try to print. No rush.,Resolved,Printing,Installed the printer from the print server and set it as the default.,11-3
+T0087,2026-10-12 01:08,Hello. I moved departments and cannot open the shared drive any more. Thanks.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-0
+T0088,2026-10-12 10:39,"Hi, Working from home today and the VPN says the server is not responding. No rush.",Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-3
+T0089,2026-10-13 02:02,I got a strange email asking me to confirm my password and I clicked the link.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-0
+T0090,2026-10-13 13:49,My laptop only works while it is on the charger. This has happened before.,Resolved,Hardware,Replaced the battery under warranty.,12-2
+T0091,2026-10-13 22:08,Hello. People say they are getting spam from my address.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-3
+T0092,2026-10-14 08:56,Good morning. I got a new phone and the sign in codes still go to the old one. This has happened before.,Resolved,Access,Registered the new phone for sign in codes and removed the old one.,3-0
+T0093,2026-10-14 16:53,Hello. I can see the team folder but it will not let me save files in it. No rush.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-3
+T0094,2026-10-14 20:31,"Coffee went on the keyboard in room 104, now it types by itself.",Resolved,Hardware,Swapped the keyboard and mouse for a new set.,15-2
+T0095,2026-10-14 23:09,"VPN will not connect from home, it stops at verifying. No rush.",Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-0
+T0096,2026-10-15 02:20,"Hi, The desk phone has no line since we rearranged the library. No rush.",Resolved,Network,Patched the wall socket to a live switch port and replaced the cable.,7-3
+T0097,2026-10-15 07:25,Laptop dies as soon as I unplug it.,Resolved,Hardware,Replaced the battery under warranty.,12-0
+T0098,2026-10-16 02:12,"Hi, Moved to a new desk and the wired connection does not work. No rush.",Resolved,Network,Patched the wall socket to a live switch port and replaced the cable.,7-1
+T0099,2026-10-16 17:05,Hello. The authenticator app is not asking me to approve my login.,Resolved,Access,Registered the new phone for sign in codes and removed the old one.,3-1
+T0100,2026-10-16 22:05,"Can someone unlock me please, I am in room 12 and cannot log on. Thanks.",Resolved,Access,Unlocked the account and cleared the old password saved on the phone.,0-3
+T0101,2026-10-17 14:01,"Access denied when I open the budget folder, it worked last month. This has happened before.",Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-1
+T0102,2026-10-18 03:50,Zoom freezes for a minute each time I save.,Resolved,Software,Cleared the application cache and installed the latest update.,16-1
+T0103,2026-10-18 21:02,Hello. Password expired this morning and the change screen will not accept a new one.,Resolved,Access,Verified identity and reset the password.,1-2
+T0104,2026-10-19 09:25,Another paper jam in the staff room copier. No rush.,Resolved,Printing,Removed the torn paper and cleaned the feed rollers.,9-3
+T0105,2026-10-20 00:40,I can reach the internet at home but the VPN gives an error. This has happened before.,Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-1
+T0106,2026-10-20 04:09,"Hi, People say they are getting spam from my address.",Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-3
+T0107,2026-10-20 09:06,"Hi, The printer in the main office needs toner. Thanks.",Resolved,Printing,Replaced the toner cartridge and ran a cleaning cycle.,10-1
+T0108,2026-10-20 21:45,"Hi, My laptop asks for a driver when I try to print. Thanks.",Resolved,Printing,Installed the printer from the print server and set it as the default.,11-3
+T0109,2026-10-21 08:45,"Access denied when I open the budget folder, it worked last month.",Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-1
+T0110,2026-10-21 17:51,Hello. Request for the math app on all the computers in the library. This has happened before.,Resolved,Software,Approved the request and installed the software from the company portal.,17-1
+T0111,2026-10-22 04:49,I need access to the front office shared mailbox. This has happened before.,Resolved,Email,Granted access to the shared mailbox and calendar.,23-0
+T0112,2026-10-22 11:49,Videos do not play in the browser in the computer lab. I have a class waiting.,Resolved,Software,Reset the browser settings and cleared saved site data.,19-3
+T0113,2026-10-22 21:09,"Hi, Some keys on my keyboard have stopped working. I have a class waiting.",Resolved,Hardware,Swapped the keyboard and mouse for a new set.,15-0
+T0114,2026-10-23 01:41,Laptops lose the wireless signal whenever the whole class gets online.,Resolved,Network,Restarted the access point and moved it to a clearer channel.,4-2
+T0115,2026-10-23 16:45,Hello. Suspicious message from someone pretending to be the principal. I have a class waiting.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-1
+T0116,2026-10-24 12:05,"Only one bar of Wi-Fi in room 104, pages take ages to load.",Resolved,Network,Restarted the access point and moved it to a clearer channel.,4-3
+T0117,2026-10-24 22:44,My account is locked again and I can't sign in to anything. This has happened before.,Resolved,Access,Unlocked the account and cleared the old password saved on the phone.,0-0
+T0118,2026-10-25 16:29,Please reset the login for a substitute teacher in the library.,Resolved,Access,Verified identity and reset the password.,1-1
+T0119,2026-10-26 07:58,"VPN will not connect from home, it stops at verifying. No rush.",Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-0
+T0120,2026-10-27 03:52,"Hi, The online gradebook shows a blank page, but it works on a colleague's computer. Thanks.",Resolved,Software,Reset the browser settings and cleared saved site data.,19-1
+T0121,2026-10-27 14:28,"Hi, Internet is down for everyone in the building since 9. No rush.",Resolved,Network,Replaced the switch and confirmed that all ports were back online.,5-3
+T0122,2026-10-28 00:40,The projector in the library says no signal.,Resolved,Hardware,Replaced the projector cable and set the display to duplicate.,13-0
+T0123,2026-10-28 09:49,I can see the team folder but it will not let me save files in it. Thanks.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-3
+T0124,2026-10-28 14:14,Good morning. Teams freezes for a minute each time I save. I have a class waiting.,Resolved,Software,Cleared the application cache and installed the latest update.,16-1
+T0125,2026-10-28 23:55,Hello. I changed my password on Friday and now the account keeps locking every hour.,Resolved,Access,Unlocked the account and cleared the old password saved on the phone.,0-2
+T0126,2026-10-29 04:55,Hello. Teams freezes for a minute each time I save. Thanks.,Resolved,Software,Cleared the application cache and installed the latest update.,16-1
+T0127,2026-10-29 08:51,Teams has been stuck on the loading screen since the update.,Resolved,Software,Cleared the application cache and installed the latest update.,16-3
+T0128,2026-10-29 17:29,I moved departments and cannot open the shared drive any more. Thanks.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-0
+T0129,2026-10-30 12:24,Good morning. Please add me to the science staff mailing list. Thanks.,Resolved,Email,Granted access to the shared mailbox and calendar.,23-2
+T0130,2026-10-30 14:30,Good morning. The bottom of my laptop is bulging near the battery. Thanks.,Resolved,Hardware,Replaced the battery under warranty.,12-3
+T0131,2026-10-30 22:32,I got a strange email asking me to confirm my password and I clicked the link.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-0
+T0132,2026-10-31 06:48,Windows has said installing updates since yesterday.,Resolved,Software,Removed unneeded startup programs and finished the pending updates.,18-2
+T0133,2026-10-31 19:14,Outlook warns that I need to delete messages to free up space. I have a class waiting.,Resolved,Email,Archived old mail and raised the mailbox limit.,22-2
+T0134,2026-11-01 06:18,Hello. It keeps asking for a code from an app I no longer have. I have a class waiting.,Resolved,Access,Registered the new phone for sign in codes and removed the old one.,3-3
+T0135,2026-11-01 23:22,Hello. Request for Excel on all the computers in the library. No rush.,Resolved,Software,Approved the request and installed the software from the company portal.,17-1
+T0136,2026-11-02 18:31,My laptop only works while it is on the charger. No rush.,Resolved,Hardware,Replaced the battery under warranty.,12-2
+T0137,2026-11-03 01:56,Hello. The battery goes from full to empty in half an hour. Thanks.,Resolved,Hardware,Replaced the battery under warranty.,12-1
+T0138,2026-11-03 13:22,Good morning. Emails sit in the outbox and do not send. Thanks.,Resolved,Email,Rebuilt the mail profile and let the mailbox sync again.,20-3
+T0139,2026-11-04 04:48,The copier in room 12 jams on almost every page. This has happened before.,Resolved,Printing,Removed the torn paper and cleaned the feed rollers.,9-0
+T0140,2026-11-04 19:01,I need access to the front office shared mailbox. This has happened before.,Resolved,Email,Granted access to the shared mailbox and calendar.,23-0
+T0141,2026-11-05 00:53,Good morning. Windows has said installing updates since yesterday. Thanks.,Resolved,Software,Removed unneeded startup programs and finished the pending updates.,18-2
+T0142,2026-11-05 17:42,Teams crashes when I open a big file.,Resolved,Software,Cleared the application cache and installed the latest update.,16-0
+T0143,2026-11-06 12:51,Zoom crashes when I open a big file. I have a class waiting.,Resolved,Software,Cleared the application cache and installed the latest update.,16-0
+T0144,2026-11-07 02:38,Prints are coming out faded with lines down the page. Thanks.,Resolved,Printing,Replaced the toner cartridge and ran a cleaning cycle.,10-0
+T0145,2026-11-07 13:48,Projector turns on but the picture is blue and blank.,Resolved,Hardware,Replaced the projector cable and set the display to duplicate.,13-2
+T0146,2026-11-08 04:19,I can reach the internet at home but the VPN gives an error.,Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-1
+T0147,2026-11-08 21:39,Hello. I got a new phone and the sign in codes still go to the old one.,Resolved,Access,Registered the new phone for sign in codes and removed the old one.,3-0
+T0148,2026-11-09 05:19,Hello. One huge document is stuck and it is blocking everyone else's printing. I have a class waiting.,Resolved,Printing,Cleared the stuck job and restarted the print spooler.,8-3
+T0149,2026-11-09 14:12,Good morning. The bottom of my laptop is bulging near the battery.,Resolved,Hardware,Replaced the battery under warranty.,12-3
+T0150,2026-11-09 17:37,Hello. The printer in the main office does not show up on my new laptop. Thanks.,Resolved,Printing,Installed the printer from the print server and set it as the default.,11-0
+T0151,2026-11-09 22:46,"Can someone unlock me please, I am in room 104 and cannot log on.",Resolved,Access,Unlocked the account and cleared the old password saved on the phone.,0-3
+T0152,2026-11-10 18:39,"Hi, Please reset the login for a substitute teacher in the computer lab.",Resolved,Access,Verified identity and reset the password.,1-1
+T0153,2026-11-11 09:17,"Hi, Printing says error and I can't delete the document from the queue. No rush.",Resolved,Printing,Cleared the stuck job and restarted the print spooler.,8-1
+T0154,2026-11-12 00:36,Hello. I forgot my password over the break and need it reset. This has happened before.,Resolved,Access,Verified identity and reset the password.,1-0
+T0155,2026-11-12 14:04,"It prints to the wrong printer each time, I want the one near me.",Resolved,Printing,Installed the printer from the print server and set it as the default.,11-2
+T0156,2026-11-12 16:43,Another paper jam in the staff room copier. This has happened before.,Resolved,Printing,Removed the torn paper and cleaned the feed rollers.,9-3
+T0157,2026-11-13 09:36,Hello. The self service reset page says my security answers are wrong.,Resolved,Access,Verified identity and reset the password.,1-3
+T0158,2026-11-13 13:44,"Hi, The battery goes from full to empty in half an hour.",Resolved,Hardware,Replaced the battery under warranty.,12-1
+T0159,2026-11-14 06:16,The math app crashes when I open a big file.,Resolved,Software,Cleared the application cache and installed the latest update.,16-0
+T0160,2026-11-14 12:21,Good morning. Computer in the computer lab makes a clicking sound and will not boot.,Resolved,Hardware,Replaced the faulty drive and rebuilt the laptop from the standard image.,14-1
+T0161,2026-11-14 16:09,Paper is stuck inside the printer and I can't reach it.,Resolved,Printing,Removed the torn paper and cleaned the feed rollers.,9-1
+T0162,2026-11-14 20:48,"VPN will not connect from home, it stops at verifying.",Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-0
+T0163,2026-11-15 03:44,"Colors look wrong on the printouts, the red is missing. No rush.",Resolved,Printing,Replaced the toner cartridge and ran a cleaning cycle.,10-3
+T0164,2026-11-15 12:48,"Hi, The printer pulls three sheets at once and then stops.",Resolved,Printing,Removed the torn paper and cleaned the feed rollers.,9-2
+T0165,2026-11-16 01:45,Hello. The laptop is stuck on a black screen when I start it.,Resolved,Hardware,Replaced the faulty drive and rebuilt the laptop from the standard image.,14-0
+T0166,2026-11-16 12:17,Good morning. My print jobs just sit in the queue and never come out. Thanks.,Resolved,Printing,Cleared the stuck job and restarted the print spooler.,8-0
+T0167,2026-11-17 06:32,"Colors look wrong on the printouts, the red is missing.",Resolved,Printing,Replaced the toner cartridge and ran a cleaning cycle.,10-3
+T0168,2026-11-17 13:57,"Hi, Prints are coming out faded with lines down the page. No rush.",Resolved,Printing,Replaced the toner cartridge and ran a cleaning cycle.,10-0
+T0169,2026-11-18 02:54,"Hi, Please add the front office printer to my computer.",Resolved,Printing,Installed the printer from the print server and set it as the default.,11-1
+T0170,2026-11-18 20:57,Hello. I moved departments and cannot open the shared drive any more. I have a class waiting.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-0
+T0171,2026-11-19 15:34,"Hi, Excel freezes for a minute each time I save. I have a class waiting.",Resolved,Software,Cleared the application cache and installed the latest update.,16-1
+T0172,2026-11-20 06:21,Hello. My ethernet cable is plugged in but there is no light on it. Thanks.,Resolved,Network,Patched the wall socket to a live switch port and replaced the cable.,7-2
+T0173,2026-11-21 02:30,Every computer in room 210 says no network connection. This has happened before.,Resolved,Network,Replaced the switch and confirmed that all ports were back online.,5-2
+T0174,2026-11-21 11:41,Suspicious message from someone pretending to be the principal. Thanks.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-1
+T0175,2026-11-22 05:57,Good morning. I changed my password on Friday and now the account keeps locking every hour. No rush.,Resolved,Access,Unlocked the account and cleared the old password saved on the phone.,0-2
+T0176,2026-11-22 18:43,The math app crashes when I open a big file.,Resolved,Software,Cleared the application cache and installed the latest update.,16-0
+T0177,2026-11-23 01:01,Hello. Please add the front office printer to my computer. This has happened before.,Resolved,Printing,Installed the printer from the print server and set it as the default.,11-1
+T0178,2026-11-23 19:24,Hello. Teams freezes for a minute each time I save.,Resolved,Software,Cleared the application cache and installed the latest update.,16-1
+T0179,2026-11-23 22:25,Good morning. Emails sit in the outbox and do not send. Thanks.,Resolved,Email,Rebuilt the mail profile and let the mailbox sync again.,20-3
+T0180,2026-11-24 09:31,Good morning. New staff member needs permission to the Adobe Reader folder.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-2
+T0181,2026-11-25 01:08,My ethernet cable is plugged in but there is no light on it.,Resolved,Network,Patched the wall socket to a live switch port and replaced the cable.,7-2
+T0182,2026-11-25 14:47,Remote access drops me after ten minutes every time.,Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-2
+T0183,2026-11-26 00:32,"The whole office is offline, phones and computers.",Resolved,Network,Replaced the switch and confirmed that all ports were back online.,5-1
+T0184,2026-11-26 07:27,"Hello. It prints to the wrong printer each time, I want the one near me. Thanks.",Resolved,Printing,Installed the printer from the print server and set it as the default.,11-2
+T0185,2026-11-26 09:30,"Hi, One huge document is stuck and it is blocking everyone else's printing. I have a class waiting.",Resolved,Printing,Cleared the stuck job and restarted the print spooler.,8-3
+T0186,2026-11-27 05:58,Hello. The browser keeps opening a strange home page.,Resolved,Software,Reset the browser settings and cleared saved site data.,19-2
+T0187,2026-11-27 13:55,I got a strange email asking me to confirm my password and I clicked the link. I have a class waiting.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-0
+T0188,2026-11-27 16:20,My account is locked again and I can't sign in to anything.,Resolved,Access,Unlocked the account and cleared the old password saved on the phone.,0-0
+T0189,2026-11-27 21:20,I can see the team folder but it will not let me save files in it.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-3
+T0190,2026-11-28 12:32,Good morning. New staff member needs permission to the PowerPoint folder. No rush.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-2
+T0191,2026-11-29 04:24,Good morning. Teams closes by itself without any message. Thanks.,Resolved,Software,Cleared the application cache and installed the latest update.,16-2
+T0192,2026-11-29 08:43,Hello. The projector in the computer lab says no signal. No rush.,Resolved,Hardware,Replaced the projector cable and set the display to duplicate.,13-0
+T0193,2026-11-30 03:43,Hello. Several staff got the same fake invoice email.,Resolved,Email,"Blocked the sender, removed the message from all mailboxes and reset the password.",21-2
+T0194,2026-11-30 19:54,"Hi, My laptop only works while it is on the charger.",Resolved,Hardware,Replaced the battery under warranty.,12-2
+T0195,2026-11-30 23:01,"Hi, Another paper jam in the staff room copier. No rush.",Resolved,Printing,Removed the torn paper and cleaned the feed rollers.,9-3
+T0196,2026-12-01 02:18,Hello. I can see the team folder but it will not let me save files in it. No rush.,Resolved,Access,Added the user to the correct security group and asked them to sign in again.,2-3
+T0197,2026-12-01 20:34,Remote access drops me after ten minutes every time.,Resolved,Network,Reinstalled the VPN profile and tested the connection from outside.,6-2
+T0198,2026-12-02 14:34,The laptop is stuck on a black screen when I start it. No rush.,Resolved,Hardware,Replaced the faulty drive and rebuilt the laptop from the standard image.,14-0
+T0199,2026-12-02 22:44,Nobody on the second floor has internet. This has happened before.,Resolved,Network,Replaced the switch and confirmed that all ports were back online.,5-0
+T0200,2026-12-03 11:22,Good morning. Can't see my manager's calendar any more. This has happened before.,Resolved,Email,Granted access to the shared mailbox and calendar.,23-1
+T0201,2026-12-04 05:15,I can't send because I am over my storage limit.,Open,,,22-1
+T0202,2026-12-04 21:01,"Hi, It says my mailbox is full.",Open,,,22-0
+T0203,2026-12-05 11:40,Good morning. The projector in the main office says no signal.,Open,,,13-0
+T0204,2026-12-05 17:42,It says my mailbox is full. I have a class waiting.,Open,,,22-0
+T0205,2026-12-06 01:04,"It prints to the wrong printer each time, I want the one near me.",Open,,,11-2
+T0206,2026-12-06 04:12,Every computer in the computer lab says no network connection. No rush.,Open,,,5-2
+T0207,2026-12-06 08:59,Good morning. Videos do not play in the browser in room 12. Thanks.,Open,,,19-3
+T0208,2026-12-06 17:51,The math app closes by itself without any message. No rush.,Open,,,16-2
+T0209,2026-12-07 07:57,The bottom of my laptop is bulging near the battery.,Open,,,12-3
+T0210,2026-12-07 10:59,"Hi, Could I get a license for Excel when you have time? This has happened before.",Open,,,17-3
+T0211,2026-12-07 16:07,I can see the team folder but it will not let me save files in it. Thanks.,Open,,,2-3
+T0212,2026-12-08 04:28,I can see the team folder but it will not let me save files in it. Thanks.,Open,,,2-3
+T0213,2026-12-08 15:27,"Hi, The self service reset page says my security answers are wrong. Thanks.",Open,,,1-3
+T0214,2026-12-09 09:57,The battery goes from full to empty in half an hour. This has happened before.,Open,,,12-1
+T0215,2026-12-09 12:24,"Hi, Attachments bounce back because the mailbox is out of room. This has happened before.",Open,,,22-3
+T0216,2026-12-09 15:58,"Access denied when I open the budget folder, it worked last month. I have a class waiting.",Open,,,2-1
+T0217,2026-12-10 03:08,Good morning. Excel crashes when I open a big file.,Open,,,16-0
+T0218,2026-12-10 14:56,"Hi, The bottom of my laptop is bulging near the battery. This has happened before.",Open,,,12-3
+T0219,2026-12-10 20:27,Hello. It says no bootable device found. I have a class waiting.,Open,,,14-2
+T0220,2026-12-11 10:20,Good morning. My account is locked again and I can't sign in to anything.,Open,,,0-0
+T0221,2026-12-11 22:12,The math app crashes when I open a big file. This has happened before.,Open,,,16-0
+T0222,2026-12-12 05:19,"Hello. The online gradebook shows a blank page, but it works on a colleague's computer. No rush.",Open,,,19-1
+T0223,2026-12-13 01:09,"Hi, I changed my password on Friday and now the account keeps locking every hour. Thanks.",Open,,,0-2
+T0224,2026-12-13 06:34,The mouse pointer jumps around by itself. This has happened before.,Open,,,15-1
+T0225,2026-12-13 08:57,"Hi, I can see the team folder but it will not let me save files in it. This has happened before.",Open,,,2-3
+T0226,2026-12-14 04:29,The battery goes from full to empty in half an hour. This has happened before.,Open,,,12-1
+T0227,2026-12-14 11:03,Good morning. Please add me to the science staff mailing list. No rush.,Open,,,23-2
+T0228,2026-12-14 14:25,Good morning. Windows has said installing updates since yesterday.,Open,,,18-2
+T0229,2026-12-15 07:07,"Hi, Laptops lose the wireless signal whenever the whole class gets online.",Open,,,4-2
+T0230,2026-12-15 23:35,"Good morning. Access denied when I open the budget folder, it worked last month.",Open,,,2-1
+T0231,2026-12-16 05:56,"Access denied when I open the budget folder, it worked last month. I have a class waiting.",Open,,,2-1
+T0232,2026-12-16 14:13,Good morning. Prints are coming out faded with lines down the page.,Open,,,10-0
+T0233,2026-12-16 20:28,Good morning. I got a strange email asking me to confirm my password and I clicked the link. I have a class waiting.,Open,,,21-0
+T0234,2026-12-17 09:38,I got a strange email asking me to confirm my password and I clicked the link. Thanks.,Open,,,21-0
+T0235,2026-12-17 14:48,"Please install Excel on my laptop, I need it for next term. This has happened before.",Open,,,17-0
+T0236,2026-12-17 20:57,"Hi, Password expired this morning and the change screen will not accept a new one. This has happened before.",Open,,,1-2
+T0237,2026-12-18 07:09,My screen will not show on the smart board. Thanks.,Open,,,13-1
+T0238,2026-12-18 16:05,The desk phone has no line since we rearranged the library.,Open,,,7-3
+T0239,2026-12-19 06:59,Computer in the library makes a clicking sound and will not boot. I have a class waiting.,Open,,,14-1
+T0240,2026-12-19 18:28,"Hi, Access denied when I open the budget folder, it worked last month. I have a class waiting.",Open,,,2-1
